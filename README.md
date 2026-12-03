@@ -2,9 +2,9 @@
 
 **Student State Engineer (Ingénieur d'État) in Software Engineering at the University M'Hamed Bougara of Boumerdès (UMBB), Algeria.** Final year (ING 5), graduating in 2027. I build web applications and I'm also a graphic designer.
 
-- 🎓 State Engineer degree in Computer Science, Software Engineering track, UMBB Boumerdès, class of 2027
-- 💼 Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
-- 🌍 English (C1) · Arabic · French
+-  State Engineer degree in Computer Science, Software Engineering track, UMBB Boumerdès, class of 2027
+-  Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
+-  English (C1) · Arabic(Native) · French(B2)
 
 ## Projects
 
