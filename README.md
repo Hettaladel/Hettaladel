@@ -16,6 +16,12 @@ Website of a professional training centre in Boumerdès, in Arabic and French. I
 
 **Stack:** Next.js, React, TypeScript, PostgreSQL · **Date:** Dec 2026 · The source code is private.
 
+### [Bureautique Online](https://www.bformationdz.com/)
+
+[![Animated preview of the Bureautique Online course: the Word and Excel book covers open and flip through real pages, then frames from the Word, Excel, Notion and AI lessons](images/bureautique-online-animation.webp)](https://www.bformationdz.com/)
+
+The online office-skills course at B.Formation, in four parts: Word, Excel, Notion and AI. I wrote its two books, the Word guide and the Excel guide. Students follow them alongside step-by-step video lessons.
+
 ## Projects
 
 | Project | Date | Stack |
