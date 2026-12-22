@@ -10,7 +10,7 @@
 
 ### [B.Formation](https://www.bformationdz.com/)
 
-[![B.Formation home page in Arabic](images/bformation.webp)](https://www.bformationdz.com/)
+[![Animated tour of the B.Formation website: home page, course videos and prices, phone version in French, and the design: Arabic lettering, Tactic Sans, colours, pixel snow](images/bformation-animation.webp)](https://www.bformationdz.com/)
 
 Website of a professional training centre in Boumerdès, in Arabic and French. I designed and built the current version on top of a colleague's first version: the new look, course prices and videos, online registration, and an admin dashboard with visitor statistics.
 
