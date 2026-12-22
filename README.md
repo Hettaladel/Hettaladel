@@ -6,6 +6,16 @@
 -  Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
 -  English (C1) · Arabic(Native) · French(B2)
 
+## Live website
+
+### [B.Formation](https://www.bformationdz.com/)
+
+[![B.Formation home page in Arabic](images/bformation.webp)](https://www.bformationdz.com/)
+
+Website of a professional training centre in Boumerdès, in Arabic and French. I designed and built the current version on top of a colleague's first version: the new look, course prices and videos, online registration, and an admin dashboard with visitor statistics.
+
+**Stack:** Next.js, React, TypeScript, PostgreSQL · **Date:** Dec 2026 · The source code is private.
+
 ## Projects
 
 | Project | Date | Stack |
