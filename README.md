@@ -10,7 +10,7 @@ My software projects, the BSchool app redesign, videos, book covers and packagin
 
 - State Engineer degree (Ingénieur d'État) in Computer Science, Software Engineering track: five years, 300 ECTS
 - Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
-- English (C1, IELTS Academic 7.0) · Arabic (native) · French (B2)
+- English (C1, IELTS Academic 7.0) · Arabic (native) · French (intermediate)
 
 ## Featured project
 
