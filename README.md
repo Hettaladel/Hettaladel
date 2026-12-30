@@ -6,15 +6,17 @@
 
 My software projects, the BSchool app redesign, videos, book covers and packaging, on one page. My CV is there too.
 
-**Student State Engineer (Ingénieur d'État) in Software Engineering at the University M'Hamed Bougara of Boumerdès (UMBB), Algeria.** Final year (ING 5), graduating in 2027. I build web applications and I'm also a graphic designer.
+**Final-year software engineering student at the University M'Hamed Bougara of Boumerdès, Algeria.** I graduate in 2027, and I'm applying for an English-taught master's in software engineering. I build software in teams, and I design the interfaces.
 
--  State Engineer degree in Computer Science, Software Engineering track, UMBB Boumerdès, class of 2027
--  Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
--  English (C1) · Arabic(Native) · French(B2)
+- State Engineer degree (Ingénieur d'État) in Computer Science, Software Engineering track: five years, 300 ECTS
+- Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
+- English (C1, IELTS Academic 7.0) · Arabic (native) · French (B2)
 
 ## Featured project
 
 ### [Smart Transit](https://github.com/Hettaladel/Smart-Transit)
+
+[![Animation of Smart Transit: a phone books a ride and gets a QR ticket, the gate opens once, and a copy of the same ticket is refused](images/smart-transit-animation.webp)](https://github.com/Hettaladel/Smart-Transit)
 
 A ticket system for public transport. A passenger books a ride and gets a QR code that works once. Jenkins tests every change, builds the Docker images and updates the application on Kubernetes. If a test fails, nothing is released.
 
