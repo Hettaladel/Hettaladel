@@ -1,4 +1,10 @@
-# Hi, I'm Adel Hettal 👋
+# Hi, I'm Hettal Adel 👋
+
+## Portfolio: [hettaladel.github.io](https://hettaladel.github.io/)
+
+[![Animated tour of the portfolio: the opening screen, the BSchool phone app, the Smart Transit ticket gate and a pile of printed design work](images/portfolio-animation.webp)](https://hettaladel.github.io/)
+
+My software projects, the BSchool app redesign, videos, book covers and packaging, on one page. My CV is there too.
 
 **Student State Engineer (Ingénieur d'État) in Software Engineering at the University M'Hamed Bougara of Boumerdès (UMBB), Algeria.** Final year (ING 5), graduating in 2027. I build web applications and I'm also a graphic designer.
 
@@ -6,7 +12,15 @@
 -  Junior developer and designer at BSchool, an e-learning platform for Algerian high-school students
 -  English (C1) · Arabic(Native) · French(B2)
 
-## Live website
+## Featured project
+
+### [Smart Transit](https://github.com/Hettaladel/Smart-Transit)
+
+A ticket system for public transport. A passenger books a ride and gets a QR code that works once. Jenkins tests every change, builds the Docker images and updates the application on Kubernetes. If a test fails, nothing is released.
+
+**My part:** the booking and validation services, the API contract and 25 automated tests · **Team:** five students · **Date:** Dec 2026 · **Stack:** Python, FastAPI, PostgreSQL, Docker, Jenkins, Kubernetes
+
+## Live websites
 
 ### [B.Formation](https://www.bformationdz.com/)
 
@@ -26,6 +40,7 @@ The online office-skills course at B.Formation, in four parts: Word, Excel, Noti
 
 | Project | Date | Stack |
 |---|---|---|
+| [Smart Transit](https://github.com/Hettaladel/Smart-Transit): QR tickets that work once, with automatic tests and deployment | Dec 2026 | FastAPI, Docker, Jenkins, Kubernetes |
 | [Gym Booking Platform](https://github.com/Hettaladel/gym-booking-platform): three Django services with Docker, built in Scrum sprints | Dec 2025 | Django |
 | [HOSPITAGE](https://github.com/Hettaladel/hospitage): medical students apply for hospital internships | Dec 2025 | Vue.js 3, Node.js, MySQL |
 | [University Events Website](https://github.com/Hettaladel/university-events-website): multi-step event approval workflow *(code being recovered)* | Jan 2025 | PHP, MySQL, Bootstrap |
@@ -37,4 +52,4 @@ All of these are university team projects. Each repository credits the full team
 ## Main skills
 PHP · MySQL · JavaScript · HTML & CSS · UI/UX design
 
-I have also used Vue.js, Node.js, Django, Java (Android) and Python in the team projects above.
+I have also used Python, FastAPI, Django, Vue.js, Node.js, Java (Android), Docker, Jenkins and Kubernetes in the team projects above.
